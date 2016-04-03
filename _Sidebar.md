@@ -3,6 +3,6 @@
 * [wiki 사용법](https://github.com/stzyoungsun/youngsun/wiki/wiki-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ### 1번 과제 (ActionScript 공부)
-* 과제하면서 특이하거나 막혔던 부분
-* 코드 리뷰
-* 느낀점  
+* 과제 리뷰
+* 코드 리뷰 느낀점
+  
