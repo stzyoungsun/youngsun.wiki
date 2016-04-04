@@ -7,4 +7,4 @@
 * [코드 리뷰 느낀점](https://github.com/stzyoungsun/youngsun/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EB%8A%90%EB%82%80%EC%A0%90)
   
 ### 2번 과제 (Stalling)  
-* [2-1일차]
+* [2-1일차] (https://github.com/stzyoungsun/youngsun/wiki/2-1%EC%9D%BC%EC%9E%90-%EA%B3%B5%EB%B6%80)
