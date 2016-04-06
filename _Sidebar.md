@@ -9,3 +9,4 @@
 ### 2번 과제 (Stalling 기본 프로그래밍)  
 * [2-1일 차 리뷰] (https://github.com/stzyoungsun/youngsun/wiki/2--1%EC%9D%BC%EC%9E%90-%EA%B3%B5%EB%B6%80)
 * [2-2일 차 리뷰] (https://github.com/stzyoungsun/youngsun/wiki/2-2%EC%9D%BC%EC%B0%A8-%EA%B3%B5%EB%B6%80)
+* [2-3일 차 최종리뷰] (https://github.com/stzyoungsun/youngsun/wiki/2--3%EC%9D%BC%EC%B0%A8-%EB%A6%AC%EB%B7%B0)
